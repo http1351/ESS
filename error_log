@@ -1,0 +1,2 @@
+[07-Nov-2024 23:40:41 UTC] PHP Warning:  file_get_contents(https://api.telegram.org/bot7617055985:AAGCel6BP7w7WJ2LuPN24DlbFnVQC7nB0Wo/sendMessage): Failed to open stream: HTTP request failed! HTTP/1.1 400 Bad Request
+ in /home/feamobf/public_html/en/ess/send_telegram.php on line 41
